@@ -1,12 +1,12 @@
 <h1 align="center">Alif Fahri Octavianto</h1>
 
 <p align="center">
-  <b>Beginner Fullstack Developer</b><br>
-  <sub>Web App Development &bull; Cyber Security Enthusiast</sub>
+  <b>Beginner Fullstack AI Engineer</b><br>
+  <sub>Mobile App Developer &bull; Cyber Security Enthusiast</sub>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=3B82F6&center=true&vCenter=true&width=800&lines=Building+fullstack+web+applications.;Web+app+development+%26+cyber+security.;Based+in+Kendal,+Indonesia."/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=3B82F6&center=true&vCenter=true&width=800&lines=Building+fullstack+AI+web+development.;mobile+app+development+%26+cyber+security.;Based+in+Kendal,+Indonesia."/>
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 
 ## About
 
-Beginner fullstack developer focused on **web app development**, with a growing interest in **cyber security**. Informatics Engineer student at **Universitas Dian Nuswantoro**, learning by building real projects — from frontend interfaces to APIs and databases. Based in Kendal, Indonesia.
+Beginner fullstack AI Developer focused on **mobile app development**, with a growing interest in **cyber security**. Informatics Engineer student at **Universitas Dian Nuswantoro**, learning by building real projects — from frontend interfaces to APIs and databases. Based in Kendal, Indonesia.
 
 <br>
 
@@ -44,17 +44,17 @@ Learning     → Golang, MongoDB, Laravel
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,vue,nuxt,react,tailwind"/>
+<img src="https://skillicons.dev/icons?i=svelte,tailwind,astro,vue,nuxt,react,kotlin"/>
 
 **Backend & Database**
 
-<img src="https://skillicons.dev/icons?i=laravel,php,nodejs,fastapi,golang,mysql,mongodb"/>
+<img src="https://skillicons.dev/icons?i=laravel,bun,rust,fastapi,golang,mysql,mongodb"/>
 
 **Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arch,postman,kali"/>
+<img src="https://skillicons.dev/icons?i=bash,github,vscode,linux,arch,docker,kali"/>
 
-`HTML5` `CSS3` `JavaScript` `TypeScript` `Vue.js` `Nuxt.js` `React` `Next.js` `Tailwind CSS` `Laravel` `PHP` `Node.js` `Python` `Golang` `MySQL` `MongoDB`
+`Svelte.js` `Astro.js` `KMP` `TypeScript` `Vue.js` `Nuxt.js` `React` `Next.js` `Tailwind CSS` `Laravel` `Gin` `Node.js` `Python` `ArchLinux` `MySQL` `MongoDB`
 
 <br>
 
@@ -74,4 +74,4 @@ Learning     → Golang, MongoDB, Laravel
 
 <br>
 
-<p align="center"><sub>built with 💙 by Alif Fahri Octavianto</sub></p>
+<p align="center"><sub>by Alif Fahri Octavianto</sub></p>
