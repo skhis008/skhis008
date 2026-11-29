@@ -44,7 +44,7 @@ Learning     → Golang, MongoDB, Laravel
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=svelte,tailwind,astro,vue,nuxt,react,kotlin"/>
+<img src="https://skillicons.dev/icons?i=svelte,tailwind,astro,vue,nuxt,react,flutter"/>
 
 **Backend & Database**
 
