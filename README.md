@@ -68,8 +68,8 @@ Learning     → Golang, MongoDB, Laravel
 ## GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=skhis008&show_icons=true&theme=tokyonight&title_color=3B82F6&icon_color=3B82F6&hide_border=true" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=skhis008&layout=compact&theme=tokyonight&title_color=3B82F6&hide_border=true" alt="Top languages">
+  <img height="170" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats">
+  <img height="170" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top languages">
 </p>
 
 <br>
