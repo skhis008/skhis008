@@ -26,7 +26,7 @@
 
 ## About
 
-Beginner fullstack AI Developer focused on **mobile app development**, with a growing interest in **cyber security**. Informatics Engineer student at **Universitas Dian Nuswantoro**, learning by building real projects — from frontend interfaces to APIs and databases. Based in Kendal, Indonesia.
+Beginner fullstack AI Developer focused on **mobile app development**, with a growing interest in **cyber security**. Informatics Engineer student at **Universitas Dian Nuswantoro**, learning by building real projects from frontend interfaces to APIs and databases. Based in Kendal, Indonesia.
 
 <br>
 
