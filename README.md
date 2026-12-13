@@ -27,7 +27,7 @@
 
 ### About Me
 
-Informatics Engineering undergraduate at **Universitas Dian Nuswantoro** based in **Kendal, Indonesia**. I focus on turning ideas into fast, maintainable software—spanning fullstack AI web platforms, cross-platform mobile applications, and secure backend architectures on Linux.
+Informatics Engineering undergraduate at **Universitas Dian Nuswantoro** based in **Kendal, Indonesia**. I focus on turning ideas into fast, maintainable software spanning fullstack AI web platforms, cross-platform mobile applications, and secure backend architectures on Linux.
 
 ```yaml
 focus:
@@ -51,7 +51,7 @@ focus:
   <tr>
     <td><strong>Backend & Data</strong></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=go,rust,fastapi,laravel,bun,postgres,supabase,mysql&perline=8" alt="Backend & Database Stack" />
+      <img src="https://skillicons.dev/icons?i=go,rust,fastapi,laravel,bun,postgres,supabase,mongo&perline=8" alt="Backend & Database Stack" />
     </td>
   </tr>
   <tr>
