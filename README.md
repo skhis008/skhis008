@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="./assets/banner.svg" alt="Alif Fahri Octavianto - Fullstack & AI Engineer" width="100%"/>
 
@@ -11,7 +11,7 @@
 
 <br/><br/>
 
-[About](#about) &nbsp;·&nbsp; [Competencies](#core-competencies) &nbsp;·&nbsp; [Tech Stack](#tech-stack) &nbsp;·&nbsp; [Projects](#featured-projects) &nbsp;·&nbsp; [Contact](#contact)
+[About](#about) &nbsp;·&nbsp; [Core Competencies](#core-competencies) &nbsp;·&nbsp; [Tech Stack](#tech-stack) &nbsp;·&nbsp; [Projects](#featured-projects) &nbsp;·&nbsp; [Contact](#contact)
 
 </div>
 
@@ -19,9 +19,11 @@
 
 ## About
 
-I'm an Informatics Engineering undergraduate at **Universitas Dian Nuswantoro** (Kendal, Indonesia) who builds software end to end: responsive web frontends, high-performance backends, AI-powered features, and cross-platform mobile apps.
+I'm an Informatics Engineering undergraduate at **Universitas Dian Nuswantoro**, based in Kendal, Indonesia, with a strong interest in software engineering and building applications across different platforms from responsive web interfaces and backend services to AI-powered features and cross-platform mobile applications.
 
-I care about software that is reliable, maintainable, and secure, and I back that up with hands-on interest in application security and penetration testing.
+I'm passionate about developing software that is reliable, maintainable, and secure. Alongside software development, I'm actively exploring application security and penetration testing to understand common vulnerabilities, learn security assessment techniques, and develop a security-conscious approach to engineering.
+
+I continuously expand my technical knowledge through hands-on projects, experimentation, and exploring technologies that help me become a better software engineer.
 
 <br/>
 
@@ -33,21 +35,21 @@ I care about software that is reliable, maintainable, and secure, and I back tha
 
 **Full-Stack Development**
 
-Designing and shipping complete products, from Nuxt and Next.js interfaces to Go, Laravel, and FastAPI services backed by PostgreSQL.
+Developing end-to-end web applications, working with modern frontend frameworks such as Nuxt and Next.js, and backend technologies including Go, Laravel, and FastAPI.
 
 </td>
 <td width="33%" valign="top">
 
 **AI Integration**
 
-Building LLM-powered features with Google Gemini, including context-grounded assistants that answer from real business data.
+Exploring AI-powered application development using Google Gemini and LLM-based features, including context-aware assistants that work with application data.
 
 </td>
 <td width="33%" valign="top">
 
-**Secure Engineering**
+**Application Security**
 
-Applying OWASP Top 10 principles, secure coding, and vulnerability assessment to build systems that hold up in production.
+Learning and applying secure coding practices, OWASP Top 10 concepts, and vulnerability assessment techniques through hands-on security exploration.
 
 </td>
 </tr>
@@ -76,7 +78,7 @@ Applying OWASP Top 10 principles, secure coding, and vulnerability assessment to
 </tr>
 <tr>
 <td><b>AI</b></td>
-<td>Google Gemini · LLM-powered features</td>
+<td>Google Gemini · LLM Integration · AI-powered Applications</td>
 </tr>
 <tr>
 <td><b>Security</b></td>
@@ -89,39 +91,43 @@ Applying OWASP Top 10 principles, secure coding, and vulnerability assessment to
 ## Featured Projects
 
 ### SmartResto AI
+
 **AI-powered restaurant management and QR ordering system** &nbsp;·&nbsp; [Live Demo](https://smartresto-ai.vercel.app) &nbsp;·&nbsp; [Source](https://github.com/skhis008/fullstack-web-resto-with-ai)
 
-A full-stack platform that lets guests order by QR code while an AI waiter assists them, and gives staff real-time visibility into operations.
+A full-stack restaurant platform that allows customers to order through QR codes while an AI-powered waiter assists with menu-related questions. It also provides staff with real-time order management capabilities.
 
-- Context-grounded AI waiter powered by Gemini and restaurant knowledge
-- Real-time cart management with product upselling
-- Live order tracking
-- Role-based dashboards for Admin, Cashier, and Kitchen
+- AI-powered waiter integrated with Gemini and restaurant-specific knowledge.
+- Interactive cart management and product recommendations.
+- Real-time order tracking.
+- Role-based dashboards for Admin, Cashier, and Kitchen.
 
 <img src="https://skillicons.dev/icons?i=go,nuxt,ts,postgres,docker&theme=dark" height="36" alt="SmartResto stack"/>
 
 <br/>
 
 ### Ansian
+
 **Antar Jemput Dinusian, a campus transportation platform**
 
-Connects students with verified student drivers through a structured pickup and fare system.
+A campus transportation platform designed to connect students with student drivers through a structured pickup and fare management system.
 
-- Zone-based fare calculation
-- Student driver verification
-- Campus transportation management
+- Zone-based fare calculation.
+- Student driver verification.
+- Campus transportation management.
 
 <img src="https://skillicons.dev/icons?i=nuxt,ts,tailwind,laravel&theme=dark" height="36" alt="Ansian stack"/>
 
 <br/>
 
 ### Kendal Jasa Website
+
 **Web development service platform** &nbsp;·&nbsp; [Live Website](https://jasa-website-kendal.vercel.app/) &nbsp;·&nbsp; [Source](https://github.com/skhis008/jasa-website-kendal)
 
-A conversion-focused landing page that presents website development services to local businesses in Kendal.
+A landing page project designed to introduce website development services to local businesses in Kendal.
 
-- Responsive, service-focused interface
-- Conversion-oriented user experience
+- Responsive interface for multiple screen sizes.
+- Service-focused content and presentation.
+- User experience designed to encourage potential client inquiries.
 
 <img src="https://skillicons.dev/icons?i=nuxt,ts,tailwind,vercel&theme=dark" height="36" alt="Kendal Jasa stack"/>
 
@@ -149,7 +155,11 @@ A conversion-focused landing page that presents website development services to 
 
 ## Education
 
-**Universitas Dian Nuswantoro** &nbsp;·&nbsp; B.Eng. in Informatics Engineering &nbsp;·&nbsp; Kendal, Indonesia
+**Universitas Dian Nuswantoro**
+
+Undergraduate Student · Informatics Engineering
+
+Kendal, Central Java, Indonesia
 
 <br/>
 
