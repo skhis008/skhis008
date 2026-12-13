@@ -1,132 +1,159 @@
+<!-- HEADER BANNER -->
 <div align="center">
-  <h1>Alif Fahri Octavianto</h1>
-  <p>
-    <strong>Fullstack & AI Engineer</strong> &nbsp;&bull;&nbsp; <strong>Mobile App Developer</strong> &nbsp;&bull;&nbsp; <strong>Cyber Security Enthusiast</strong>
-  </p>
 
-  <p>
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=3B82F6&center=true&vCenter=true&width=760&lines=Building+end-to-end+AI-powered+web+%26+mobile+applications.;Engineering+fast+APIs+with+Go%2C+Rust%2C+and+TypeScript.;Informatics+Engineering+Student+at+Universitas+Dian+Nuswantoro." alt="Typing SVG" />
-  </p>
+<img src="./assets/banner.svg" alt="Alif Fahri Octavianto - Fullstack &amp; AI Engineer" width="100%"/>
 
-  <p>
-    <a href="https://portfolio-alif-fahrio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=3B82F6" alt="Portfolio" /></a>
-    <a href="https://www.linkedin.com/in/alif-fahri-octavianto-bb25a1432"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=3B82F6" alt="LinkedIn" /></a>
-    <a href="mailto:aliffahrioctavianto@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-    <a href="https://www.instagram.com/aliffhrio_"><img src="https://img.shields.io/badge/Instagram-0F172A?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
-  </p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=1000&color=818CF8&center=true&vCenter=true&width=620&lines=Engineering+software+with+purpose.;Building+AI-powered+experiences.;Exploring+modern+backend+architectures.;Learning+to+build+more+secure+systems." alt="Typing intro"/>
 
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=skhis008&label=Profile%20Views&color=3B82F6&style=flat-square" alt="Profile Views" />
-    <img src="https://img.shields.io/github/followers/skhis008?style=flat-square&color=3B82F6" alt="Followers" />
-    <img src="https://img.shields.io/github/stars/skhis008?affiliations=OWNER&style=flat-square&color=3B82F6" alt="Stars" />
-    <img src="https://img.shields.io/badge/Location-Kendal%2C%20Indonesia-1E293B?style=flat-square" alt="Location" />
-  </p>
+<br/>
+
+<a href="https://portfolio-alif-fahrio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/alif-fahri-octavianto-bb25a1432"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/skhis008"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="mailto:aliffahrioctavianto@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+<br/><br/>
+
+<sub>Software Engineering &nbsp;·&nbsp; Artificial Intelligence &nbsp;·&nbsp; Mobile Development &nbsp;·&nbsp; Cybersecurity</sub>
+
 </div>
 
----
+<br/>
 
-### About Me
+## 👋 About
 
-Informatics Engineering undergraduate at **Universitas Dian Nuswantoro** based in **Kendal, Indonesia**. I focus on turning ideas into fast, maintainable software spanning fullstack AI web platforms, cross-platform mobile applications, and secure backend architectures on Linux.
+I'm an **Informatics Engineering** undergraduate at **Universitas Dian Nuswantoro**, based in Kendal, Indonesia.
 
-```yaml
-focus:
-  fullstack_ai: "LLM integration (Gemini SDK), grounded RAG workflows, REST APIs"
-  web_mobile:   "Nuxt, Next.js, SvelteKit, TypeScript, Tailwind CSS, Flutter"
-  backend_db:   "Go (Gin), Rust, FastAPI, Laravel, PostgreSQL, Supabase"
-  security_os:  "Secure coding, OWASP Top 10, Linux environments, Docker"
-```
-
----
-
-### Tech Stack
+I build end-to-end software: modern web frontends, high-performance backends, AI integrations, and cross-platform mobile apps. I'm also deeply interested in application security and penetration testing, always exploring how software can be made more reliable, maintainable, and secure.
 
 <table>
-  <tr>
-    <td width="160"><strong>Frontend & Mobile</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=nuxt,next,vue,react,svelte,ts,tailwind,flutter&perline=8" alt="Frontend & Mobile Stack" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Backend & Data</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=go,rust,fastapi,laravel,bun,postgres,supabase,mongo&perline=8" alt="Backend & Database Stack" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>DevOps & Security</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=linux,arch,docker,git,github,vscode,bash,kali&perline=8" alt="Tools & Security Stack" />
-    </td>
-  </tr>
+<tr>
+<td>🎓 <b>Education</b><br/>Informatics Engineering, UDINUS</td>
+<td>📍 <b>Location</b><br/>Kendal, Indonesia</td>
+<td>🎯 <b>Focus</b><br/>Fullstack · AI · Security</td>
+</tr>
 </table>
 
----
+<br/>
 
-### Featured Projects
+## 🛠️ Tech Stack
+
+**Frontend**
+<br/>
+<img src="https://skillicons.dev/icons?i=nuxt,next,vue,react,svelte,ts,tailwind&theme=dark" height="52" alt="Frontend"/>
+
+**Backend**
+<br/>
+<img src="https://skillicons.dev/icons?i=go,rust,python,fastapi,laravel,bun&theme=dark" height="52" alt="Backend"/>
+
+
+**Database & Infrastructure**
+<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,docker,linux,git&theme=dark" height="52" alt="Database and Infrastructure"/>
+
+**Mobile**
+<br/>
+<img src="https://skillicons.dev/icons?i=flutter,kotlin,androidstudio&theme=dark" height="52" alt="Mobile"/>
+
+
+**AI & Security**
+<br/>
+AI Integration (Google Gemini, LLM-powered features) · Kali Linux · Burp Suite · Wireshark
+<br/>
+Web Application Security · OWASP Top 10 · Network Security · Secure Coding · Vulnerability Assessment
+
+<br/>
+
+## 🚀 Selected Projects
 
 <table>
-  <thead>
-    <tr>
-      <th align="left" width="26%">Project</th>
-      <th align="left" width="46%">Overview</th>
-      <th align="left" width="28%">Stack</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>
-        <strong>SmartResto AI</strong><br />
-        <a href="https://smartresto-ai.vercel.app">Live Demo</a> &bull;
-        <a href="https://github.com/skhis008/fullstack-web-resto-with-ai">Source</a>
-      </td>
-      <td>
-        Full-stack QR self-order &amp; restaurant operations system featuring a grounded AI waiter, real-time cart upselling, live order tracking, and role-based dashboards (Admin, Cashier, Kitchen).
-      </td>
-      <td>
-        <code>Go</code> <code>Gin</code> <code>Nuxt 4</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Gemini AI</code> <code>Docker</code>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <strong>Ansian</strong><br />
-        <sub>Antar Jemput Dinusian</sub>
-      </td>
-      <td>
-        Campus shuttle platform engineered with zone-based fare calculation and student driver verification workflows.
-      </td>
-      <td>
-        <code>Nuxt 4</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Laravel API</code>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <strong>Kendal Jasa Website</strong><br />
-        <a href="https://jasa-website-kendal.vercel.app/">Live Site</a> &bull;
-        <a href="https://github.com/skhis008/jasa-website-kendal">Source</a>
-      </td>
-      <td>
-        Clean, conversion-focused web development service landing page built for local businesses in Kendal.
-      </td>
-      <td>
-        <code>Nuxt</code> <code>Tailwind CSS</code> <code>TypeScript</code> <code>Vercel</code>
-      </td>
-    </tr>
-  </tbody>
+<tr>
+<td width="100%">
+
+### 🍽️ SmartResto AI
+**AI-Powered Restaurant Management & QR Ordering System**
+
+A full-stack restaurant platform that combines QR-based ordering, intelligent AI assistance, and real-time restaurant operations.
+
+- 🤖 Context-grounded AI waiter powered by Gemini and restaurant knowledge
+- 🛒 Real-time cart management and product upselling
+- 📦 Live order tracking
+- 👥 Role-based dashboards for Admin, Cashier, and Kitchen
+
+<img src="https://skillicons.dev/icons?i=go,nuxt,ts,postgres,docker&theme=dark" height="36" alt="SmartResto stack"/>
+
+<br/>
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-4338CA?style=flat-square&logo=vercel&logoColor=white)](https://smartresto-ai.vercel.app)
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/skhis008/fullstack-web-resto-with-ai)
+
+</td>
+</tr>
+<tr>
+<td width="100%">
+
+### 🛵 Ansian
+**Antar Jemput Dinusian**
+
+A campus transportation platform that connects students with student drivers through a structured pickup system.
+
+- 💸 Zone-based fare calculation
+- ✅ Student driver verification
+- 🏫 Campus transportation management
+
+<img src="https://skillicons.dev/icons?i=nuxt,ts,tailwind,laravel&theme=dark" height="36" alt="Ansian stack"/>
+
+</td>
+</tr>
+<tr>
+<td width="100%">
+
+### 🌐 Kendal Jasa Website
+**Web Development Service Platform**
+
+A modern landing page presenting website development services to local businesses in Kendal.
+
+- 📱 Responsive interface
+- 🎯 Service-focused presentation
+- 📈 Conversion-oriented user experience
+
+<img src="https://skillicons.dev/icons?i=nuxt,ts,tailwind,vercel&theme=dark" height="36" alt="Kendal Jasa stack"/>
+
+<br/>
+
+[![Live Website](https://img.shields.io/badge/Live_Website-4338CA?style=flat-square&logo=vercel&logoColor=white)](https://jasa-website-kendal.vercel.app/)
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/skhis008/jasa-website-kendal)
+
+</td>
+</tr>
 </table>
 
----
+<br/>
 
-### GitHub Analytics
+## 📊 GitHub Activity
 
 <div align="center">
-  <img height="175" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" />
-  <img height="175" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top Languages" />
+
+<img src="https://streak-stats.demolab.com?user=skhis008&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="680"/>
+
+<br/>
+
+<img width="340" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Statistics"/>
+<img width="340" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top Languages"/>
+<img width="340" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most Commit Language"/>
+<img width="340" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive Time"/>
+
 </div>
 
-<br />
+<br/>
 
+<!-- FOOTER -->
 <div align="center">
-  <sub>Crafted by <strong>Alif Fahri Octavianto</strong> &bull; Kendal, Indonesia</sub>
+
+**Engineering with purpose. Building with curiosity.**
+
+<sub>© 2026 · Designed and maintained by Alif Fahri Octavianto</sub>
+
+<img src="./assets/footer.svg" alt="" width="100%"/>
+
 </div>
