@@ -62,11 +62,11 @@ Learning and applying secure coding practices, OWASP Top 10 concepts, and vulner
 <table>
 <tr>
 <td width="190"><b>Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=html,css,js,ts,vue,nuxt,react,next,svelte,tailwind&theme=dark&perline=10" height="48" alt="Frontend"/></td>
+<td><img src="https://skillicons.dev/icons?i=astro,bootstrap,js,ts,vue,nuxt,react,next,svelte,tailwind&theme=dark&perline=10" height="48" alt="Frontend"/></td>
 </tr>
 <tr>
 <td width="190"><b>Backend</b></td>
-<td><img src="https://skillicons.dev/icons?i=go,rust,python,php,nodejs,express,fastapi,laravel,bun,graphql&theme=dark&perline=10" height="48" alt="Backend"/></td>
+<td><img src="https://skillicons.dev/icons?i=go,rust,python,php,nodejs,express,fastapi,laravel,bun,ruby&theme=dark&perline=10" height="48" alt="Backend"/></td>
 </tr>
 <tr>
 <td width="190"><b>Data & Infrastructure</b></td>
@@ -74,7 +74,7 @@ Learning and applying secure coding practices, OWASP Top 10 concepts, and vulner
 </tr>
 <tr>
 <td width="190"><b>Mobile & Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,github,vscode,postman,figma,vercel,bash&theme=dark&perline=10" height="48" alt="Mobile & Tools"/></td>
+<td><img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,github,vscode,netlify,figma,vercel,bash&theme=dark&perline=10" height="48" alt="Mobile & Tools"/></td>
 </tr>
 <tr>
 <td><b>AI</b></td>
