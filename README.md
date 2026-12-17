@@ -11,7 +11,7 @@
 
 <br/><br/>
 
-[About](#about) &nbsp;·&nbsp; [Core Competencies](#core-competencies) &nbsp;·&nbsp; [Tech Stack](#tech-stack) &nbsp;·&nbsp; [Projects](#featured-projects) &nbsp;·&nbsp; [Contact](#contact)
+[About](#about) &nbsp;·&nbsp; [Focus Areas](#focus-areas) &nbsp;·&nbsp; [Tech Stack](#tech-stack) &nbsp;·&nbsp; [Projects](#featured-projects) &nbsp;·&nbsp; [Contact](#contact)
 
 </div>
 
@@ -19,15 +19,17 @@
 
 ## About
 
-I'm an Informatics Engineering undergraduate at **Universitas Dian Nuswantoro**, based in Kendal, Indonesia, with a strong interest in software engineering and building applications across different platforms from responsive web interfaces and backend services to AI-powered features and cross-platform mobile applications.
+I'm a first-year Informatics Engineering student at **Universitas Dian Nuswantoro**, based in Kendal, Indonesia, with a growing passion for software development and technology.
 
-I'm passionate about developing software that is reliable, maintainable, and secure. Alongside software development, I'm actively exploring application security and penetration testing to understand common vulnerabilities, learn security assessment techniques, and develop a security-conscious approach to engineering.
+I'm currently exploring software engineering, focusing on full-stack web development, backend engineering, AI integration, and cross-platform mobile development. I enjoy learning new technologies and turning ideas into practical applications through hands-on projects.
 
-I continuously expand my technical knowledge through hands-on projects, experimentation, and exploring technologies that help me become a better software engineer.
+Beyond software development, I'm also interested in application security and penetration testing, where I'm gradually learning about cybersecurity concepts, secure coding practices, and common web application vulnerabilities.
+
+I believe that becoming a better developer is a continuous journey built through curiosity, consistent learning, experimentation, and real-world projects.
 
 <br/>
 
-## Core Competencies
+## Focus Areas
 
 <table>
 <tr>
@@ -35,21 +37,21 @@ I continuously expand my technical knowledge through hands-on projects, experime
 
 **Full-Stack Development**
 
-Developing end-to-end web applications, working with modern frontend frameworks such as Nuxt and Next.js, and backend technologies including Go, Laravel, and FastAPI.
+Learning to build end-to-end web applications using modern frontend frameworks and backend technologies. Exploring tools such as Nuxt, Next.js, Go, Laravel, and FastAPI.
 
 </td>
 <td width="33%" valign="top">
 
-**AI Integration**
+**Artificial Intelligence**
 
-Exploring AI-powered application development using Google Gemini and LLM-based features, including context-aware assistants that work with application data.
+Exploring AI integration and LLM-powered applications using technologies such as Google Gemini. Interested in building practical applications with intelligent features.
 
 </td>
 <td width="33%" valign="top">
 
-**Application Security**
+**Cybersecurity**
 
-Learning and applying secure coding practices, OWASP Top 10 concepts, and vulnerability assessment techniques through hands-on security exploration.
+Developing an understanding of application security, OWASP Top 10, secure coding practices, and penetration testing fundamentals through ethical and educational exploration.
 
 </td>
 </tr>
@@ -77,11 +79,11 @@ Learning and applying secure coding practices, OWASP Top 10 concepts, and vulner
 <td><img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,github,vscode,netlify,figma,vercel,bash&theme=dark&perline=10" height="48" alt="Mobile & Tools"/></td>
 </tr>
 <tr>
-<td><b>AI</b></td>
+<td><b>AI & Machine Learning</b></td>
 <td>Google Gemini · LLM Integration · AI-powered Applications</td>
 </tr>
 <tr>
-<td><b>Security</b></td>
+<td><b>Cybersecurity</b></td>
 <td>Kali Linux · Burp Suite · Wireshark · OWASP Top 10 · Network Security · Vulnerability Assessment</td>
 </tr>
 </table>
@@ -92,9 +94,9 @@ Learning and applying secure coding practices, OWASP Top 10 concepts, and vulner
 
 ### SmartResto AI
 
-**AI-powered restaurant management and QR ordering system** &nbsp;·&nbsp; [Live Demo](https://smartresto-ai.vercel.app) &nbsp;·&nbsp; [Source](https://github.com/skhis008/fullstack-web-resto-with-ai)
+**AI-powered Restaurant Management and QR Ordering System** · [Live Demo](https://smartresto-ai.vercel.app) · [Source Code](https://github.com/skhis008/fullstack-web-resto-with-ai)
 
-A full-stack restaurant platform that allows customers to order through QR codes while an AI-powered waiter assists with menu-related questions. It also provides staff with real-time order management capabilities.
+A full-stack restaurant platform developed as a hands-on software engineering project. It allows customers to order through QR codes while an AI-powered waiter assists with menu-related questions.
 
 - AI-powered waiter integrated with Gemini and restaurant-specific knowledge.
 - Interactive cart management and product recommendations.
@@ -107,9 +109,9 @@ A full-stack restaurant platform that allows customers to order through QR codes
 
 ### Ansian
 
-**Antar Jemput Dinusian, a campus transportation platform**
+**Antar Jemput Dinusian – Campus Transportation Platform**
 
-A campus transportation platform designed to connect students with student drivers through a structured pickup and fare management system.
+A campus transportation platform concept designed to connect students with student drivers through a structured pickup and fare management system.
 
 - Zone-based fare calculation.
 - Student driver verification.
@@ -121,9 +123,9 @@ A campus transportation platform designed to connect students with student drive
 
 ### Kendal Jasa Website
 
-**Web development service platform** &nbsp;·&nbsp; [Live Website](https://jasa-website-kendal.vercel.app/) &nbsp;·&nbsp; [Source](https://github.com/skhis008/jasa-website-kendal)
+**Web Development Service Platform** · [Live Website](https://jasa-website-kendal.vercel.app/) · [Source Code](https://github.com/skhis008/jasa-website-kendal)
 
-A landing page project designed to introduce website development services to local businesses in Kendal.
+A landing page project created to explore how web development services can be presented to local businesses in Kendal.
 
 - Responsive interface for multiple screen sizes.
 - Service-focused content and presentation.
@@ -141,7 +143,7 @@ A landing page project designed to introduce website development services to loc
 
 <br/>
 
-<img height="195" src="https://github-readme-stats.vercel.app/api?username=skhis008&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats and Rank"/>
+<img height="195" src="https://github-readme-stats.vercel.app/api?username=skhis008&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
 <img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=skhis008&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
 
 <br/>
@@ -157,9 +159,19 @@ A landing page project designed to introduce website development services to loc
 
 **Universitas Dian Nuswantoro**
 
-Undergraduate Student · Informatics Engineering
+First-Year Undergraduate Student · Informatics Engineering
 
 Kendal, Central Java, Indonesia
+
+<br/>
+
+## Currently Learning
+
+- Improving software engineering fundamentals and development practices.
+- Exploring advanced backend and frontend development.
+- Building practical applications with AI integration.
+- Learning application security and ethical penetration testing.
+- Strengthening problem-solving skills through personal projects.
 
 <br/>
 
@@ -178,6 +190,6 @@ Kendal, Central Java, Indonesia
 
 <img src="./assets/footer.svg" alt="" width="100%"/>
 
-<sub>© 2026 Alif Fahri Octavianto</sub>
+<sub>© 2026 Alif Fahri Octavianto · Always Learning, Always Building.</sub>
 
 </div>
