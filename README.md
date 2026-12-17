@@ -68,15 +68,15 @@ Developing an understanding of application security, OWASP Top 10, secure coding
 </tr>
 <tr>
 <td width="190"><b>Backend</b></td>
-<td><img src="https://skillicons.dev/icons?i=go,rust,python,php,nodejs,express,fastapi,laravel,bun,ruby&theme=dark&perline=10" height="48" alt="Backend"/></td>
+<td><img src="https://skillicons.dev/icons?i=go,rust,python,net,cpp,express,fastapi,laravel,bun,cs&theme=dark&perline=10" height="48" alt="Backend"/></td>
 </tr>
 <tr>
 <td width="190"><b>Data & Infrastructure</b></td>
-<td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase,firebase,docker,nginx,linux,git&theme=dark&perline=10" height="48" alt="Data & Infrastructure"/></td>
+<td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase,sqlite,docker,nginx,linux,debian&theme=dark&perline=10" height="48" alt="Data & Infrastructure"/></td>
 </tr>
 <tr>
 <td width="190"><b>Mobile & Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,github,vscode,netlify,figma,vercel,bash&theme=dark&perline=10" height="48" alt="Mobile & Tools"/></td>
+<td><img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,github,vscode,git,figma,vercel,bash&theme=dark&perline=10" height="48" alt="Mobile & Tools"/></td>
 </tr>
 <tr>
 <td><b>AI & Machine Learning</b></td>
