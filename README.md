@@ -1,10 +1,15 @@
- <div align="center">
+<div align="center">
 
 <img src="./assets/banner.svg" alt="Alif Fahri Octavianto - Fullstack & AI Engineer" width="100%"/>
+
+<h1>Alif Fahri Octavianto</h1>
+
+<p>Full-Stack Developer & AI Engineer Enthusiast · Informatics Engineering @ Universitas Dian Nuswantoro</p>
 
 <br/>
 
 <a href="https://www.aliffahrio.my.id"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.optivdev.web.id"><img src="https://img.shields.io/badge/Optivdev-0F766E?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Optivdev"/></a>
 <a href="https://www.linkedin.com/in/alif-fahri-octavianto-bb25a1432"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:aliffahrioctavianto@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/skhis008"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
@@ -19,7 +24,7 @@
 
 ## About
 
-I'm a first-year Informatics Engineering student at **Universitas Dian Nuswantoro**, based in Kendal, Indonesia, with a growing passion for software development and technology.
+I'm **Alif Fahri Octavianto**, a first-year Informatics Engineering student at **Universitas Dian Nuswantoro**, based in Kendal, Indonesia, with a growing passion for software development and technology.
 
 I'm currently exploring software engineering, focusing on full-stack web development, backend engineering, AI integration, and cross-platform mobile development. I enjoy learning new technologies and turning ideas into practical applications through hands-on projects.
 
@@ -92,6 +97,20 @@ Developing an understanding of application security, OWASP Top 10, secure coding
 
 ## Featured Projects
 
+### Optivdev
+
+**Fullstack Web Development & AI Integration Service Platform** · [Live Website](https://www.optivdev.web.id)
+
+A web and AI service platform built from scratch using Next.js, featuring an interactive AI assistant, automated contact workflows, custom domain routing, and technical SEO setup.
+
+- Bilingual interface (Indonesian & English) for local and remote clients.
+- Built-in AI assistant powered by Google Gemini API for service inquiries.
+- Production setup with transactional email (Brevo + Zoho Mail), custom DNS, sitemap, and Google Search Console.
+
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,vercel&theme=dark" height="36" alt="Optivdev stack"/>
+
+<br/>
+
 ### SmartResto AI
 
 **AI-powered Restaurant Management and QR Ordering System** · [Live Demo](https://smartresto-ai.vercel.app) · [Source Code](https://github.com/skhis008/fullstack-web-resto-with-ai)
@@ -118,20 +137,6 @@ A campus transportation platform concept designed to connect students with stude
 - Campus transportation management.
 
 <img src="https://skillicons.dev/icons?i=nuxt,ts,tailwind,laravel&theme=dark" height="36" alt="Ansian stack"/>
-
-<br/>
-
-### Kendal Jasa Website
-
-**Web Development Service Platform** · [Live Website](https://jasa-website-kendal.vercel.app/) · [Source Code](https://github.com/skhis008/jasa-website-kendal)
-
-A landing page project created to explore how web development services can be presented to local businesses in Kendal.
-
-- Responsive interface for multiple screen sizes.
-- Service-focused content and presentation.
-- User experience designed to encourage potential client inquiries.
-
-<img src="https://skillicons.dev/icons?i=nuxt,ts,tailwind,vercel&theme=dark" height="36" alt="Kendal Jasa stack"/>
 
 <br/>
 
@@ -181,7 +186,8 @@ Kendal, Central Java, Indonesia
 | :-- | :-- |
 | **Email** | [aliffahrioctavianto@gmail.com](mailto:aliffahrioctavianto@gmail.com) |
 | **LinkedIn** | [alif-fahri-octavianto](https://www.linkedin.com/in/alif-fahri-octavianto-bb25a1432) |
-| **Portfolio** | [portfolio-alif-fahrio.vercel.app](https://portfolio-alif-fahrio.vercel.app/) |
+| **Portfolio** | [www.aliffahrio.my.id](https://www.aliffahrio.my.id) |
+| **Website / Service** | [www.optivdev.web.id](https://www.optivdev.web.id) |
 | **Location** | Kendal, Central Java, Indonesia |
 
 <br/>
